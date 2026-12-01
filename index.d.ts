@@ -85,6 +85,8 @@ export interface WreckHttpOptions {
   payload?: any;
   headers?: { [key: string]: any } | undefined;
   redirects?: number | undefined;
+  /** Passed to `fetch`. `"manual"` hands a redirect back instead of following it. */
+  redirect?: "follow" | "manual" | "error" | undefined;
   redirect303?: boolean | undefined;
   beforeRedirect?: ((
     redirectMethod: string,

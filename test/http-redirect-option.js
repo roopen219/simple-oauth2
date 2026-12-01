@@ -1,3 +1,4 @@
+/* global Response */
 import {
   describe, it, expect, afterEach, vi
 } from "vitest";
