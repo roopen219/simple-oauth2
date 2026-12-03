@@ -1,6 +1,6 @@
 {
   "name": "simple-oauth2",
-  "version": "5.0.2",
+  "version": "5.0.3",
   "type": "module",
   "support": true,
   "description": "Node.js client for OAuth2 (ESM, Node 18+)",
